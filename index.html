@@ -1,0 +1,1920 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="Musarrat Nashita is a web developer creating modern, responsive digital experiences, web applications and thoughtful interfaces. Explore selected projects, skills and certificates.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Nashita">
+  <link rel="canonical" href="https://YOUR-DOMAIN.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Musarrat Nashita — Web Developer & Digital Creative">
+  <meta property="og:description" content="Explore selected web development projects, skills, certificates and ways to connect with Nashita.">
+  <meta property="og:url" content="https://YOUR-DOMAIN.com/">
+  <meta property="og:image" content="https://YOUR-DOMAIN.com/assets/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Musarrat Nashita — Web Developer & Digital Creative">
+  <meta name="twitter:description" content="Modern websites, thoughtful interfaces and digital experiences.">
+  <title>Nashita — Web Developer & Digital Creative</title>
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #10110f;
+      --surface: #171915;
+      --surface-2: #1d2119;
+      --text: #f3f3eb;
+      --muted: #a2a69a;
+      --line: rgba(225,238,205,.14);
+      --lime: #c7f36b;
+      --lime-soft: #e1ffad;
+      --max: 1180px;
+      --ease: cubic-bezier(.2,.75,.25,1);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+    #projects { scroll-margin-top: 100px; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Manrope, system-ui, sans-serif;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 30;
+      opacity: .12;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.92' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.14'/%3E%3C/svg%3E");
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    img { display: block; max-width: 100%; }
+    ::selection { background: var(--lime); color: #11140c; }
+
+    .wrap { width: min(var(--max), calc(100% - 56px)); margin-inline: auto; }
+    .mono,.eyebrow,.section-index,.nav-note,.micro {
+      font-family: "DM Mono", monospace;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    .mono,.micro { font-size: 10px; color: var(--muted); }
+
+    .topbar {
+      height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(16,17,15,.78);
+      backdrop-filter: blur(20px);
+    }
+
+    .brand { font-size: 27px; font-weight: 800; letter-spacing: -2px; }
+    .brand span { color: var(--lime); }
+    nav { display: flex; gap: 25px; }
+    nav a { font-size: 12px; color: #c5c9bc; transition: color .25s; }
+    nav a:hover { color: var(--lime); }
+
+    .availability {
+      font: 10px "DM Mono";
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .availability i {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--lime);
+      margin-right: 8px;
+      box-shadow: 0 0 13px #c7f36b99;
+    }
+    .menu-toggle {
+      display: none;
+      color: var(--text);
+      background: none;
+      border: 0;
+      font-size: 25px;
+    }
+
+    .hero {
+      min-height: 760px;
+      display: grid;
+      grid-template-columns: 1.08fr .92fr;
+      gap: 48px;
+      align-items: center;
+      position: relative;
+      padding-block: 82px 100px;
+    }
+    .eyebrow { font-size: 10px; color: var(--lime); margin: 0 0 28px; }
+    .hero h1 {
+      font-size: clamp(58px,8vw,108px);
+      line-height: .91;
+      letter-spacing: -.09em;
+      font-weight: 800;
+      margin: 0;
+      max-width: 740px;
+    }
+    .hero h1 .stroke { color: transparent; -webkit-text-stroke: 1px rgba(243,243,235,.8); }
+    .hero h1 .lime { color: var(--lime); }
+    .hero-copy { max-width: 500px; color: #b7bbae; font-size: 16px; line-height: 1.8; margin: 30px 0; }
+    .hero-copy strong { color: var(--text); }
+
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      padding: 14px 19px;
+      border: 1px solid var(--line);
+      font-size: 12px;
+      font-weight: 800;
+      position: relative;
+      overflow: hidden;
+      transition: transform .3s var(--ease),background .3s,border-color .3s;
+      will-change: transform;
+    }
+    .btn-primary { background: var(--lime); border-color: var(--lime); color: #15190e; }
+    .btn-primary:hover { background: var(--lime-soft); transform: translateY(-4px); }
+    .btn-ghost:hover { border-color: var(--lime); color: var(--lime); transform: translateY(-4px); }
+    .hero-meta { display: flex; gap: 26px; flex-wrap: wrap; margin-top: 55px; }
+
+    .hero-art {
+      height: 490px;
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      border: 1px solid rgba(226,243,190,.22);
+      background: radial-gradient(ellipse at 48% 44%,#37442a 0,#20271b 35%,#141711 72%);
+      perspective: 900px;
+    }
+    .hero-art::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(130deg,transparent 25%,rgba(220,255,166,.07) 48%,transparent 66%);
+      transform: translateX(-65%);
+      animation: lightSweep 8s ease-in-out infinite;
+    }
+    .art-grid {
+      position: absolute;
+      inset: -20%;
+      opacity: .25;
+      background-image: linear-gradient(rgba(210,239,165,.18) 1px,transparent 1px),linear-gradient(90deg,rgba(210,239,165,.18) 1px,transparent 1px);
+      background-size: 42px 42px;
+      transform: perspective(500px) rotateX(58deg) scale(1.5);
+      transform-origin: center;
+    }
+    .glass-orb {
+      position: absolute;
+      left: 50%;
+      top: 47%;
+      width: 205px;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      transform: translate(-50%,-50%);
+      background: radial-gradient(circle at 30% 25%,#f2ffd8 0,#c7f36b 13%,#8cac49 36%,#455b2d 61%,#1b2415 78%);
+      box-shadow: inset -22px -24px 40px #10150c,0 0 80px #b5ed5c55,0 0 150px #9fce4b26;
+      filter: drop-shadow(0 28px 28px #0008);
+      z-index: 2;
+      transition: transform .25s ease-out,filter .3s;
+    }
+    .glass-orb::after {
+      content: "";
+      position: absolute;
+      inset: 8%;
+      border: 1px solid #f3ffd277;
+      border-radius: 50%;
+      transform: rotate(-24deg) scaleX(.62);
+    }
+    .glass-ring {
+      position: absolute;
+      left: 50%;
+      top: 47%;
+      width: 330px;
+      height: 330px;
+      border: 1px solid #b8df7d88;
+      border-radius: 50%;
+      transform: translate(-50%,-50%) rotateX(65deg) rotateZ(-25deg);
+      box-shadow: 0 0 35px #c7f36b1b;
+    }
+    .glass-ring.r2 {
+      width: 260px;
+      height: 400px;
+      transform: translate(-50%,-50%) rotateY(65deg) rotateZ(35deg);
+      border-color: #e5ffb344;
+    }
+    .art-cross { position: absolute; right: 25px; top: 22px; color: var(--lime); font-size: 25px; }
+    .art-label {
+      position: absolute;
+      left: 22px;
+      right: 22px;
+      bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      z-index: 3;
+    }
+    .art-label span:last-child { color: var(--lime); }
+    .shard-layer { position: absolute; inset: 0; z-index: 8; pointer-events: none; overflow: hidden; }
+    .shard {
+      position: absolute;
+      width: 0;
+      height: 0;
+      border-left: var(--w) solid transparent;
+      border-right: var(--w) solid transparent;
+      border-bottom: var(--h) solid rgba(221,255,171,.52);
+      filter: drop-shadow(0 0 8px #c7f36b55);
+      animation: shardFly 950ms cubic-bezier(.15,.7,.2,1) forwards;
+    }
+
+    @keyframes shardFly {
+      0% { opacity: 0; transform: translate(0,0) rotate(0) scale(.4); }
+      12% { opacity: 1; }
+      100% { opacity: 0; transform: translate(var(--dx),var(--dy)) rotate(var(--rot)) scale(1.1); }
+    }
+    @keyframes lightSweep {
+      0%,20% { transform: translateX(-80%); }
+      65%,100% { transform: translateX(80%); }
+    }
+    .scroll-cue { position: absolute; bottom: 26px; left: 0; }
+    .scroll-cue::before {
+      content: "";
+      display: inline-block;
+      width: 36px;
+      height: 1px;
+      background: var(--lime);
+      vertical-align: middle;
+      margin-right: 10px;
+    }
+
+    .ticker {
+      overflow: hidden;
+      border-block: 1px solid var(--line);
+      padding: 16px 0;
+      white-space: nowrap;
+      color: var(--lime);
+      font: 10px "DM Mono";
+      letter-spacing: .15em;
+    }
+    .ticker-track { display: flex; width: max-content; animation: ticker 32s linear infinite; }
+    .ticker-track span { padding-right: 36px; }
+    @keyframes ticker { to { transform: translateX(-50%); } }
+
+    .content { padding-block: 112px; border-bottom: 1px solid var(--line); position: relative; }
+    .section-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 42px; }
+    .section-index { font-size: 10px; color: var(--lime); }
+    .section-title {
+      font-size: clamp(40px,5.7vw,70px);
+      line-height: 1.03;
+      letter-spacing: -.075em;
+      margin: 0 0 34px;
+      font-weight: 800;
+    }
+    .section-title em { font-style: normal; color: var(--lime); }
+
+    .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 70px; }
+    .about-copy { max-width: 620px; color: var(--muted); font-size: 14px; line-height: 1.9; }
+    .about-copy .lead { font-size: 21px; line-height: 1.5; color: var(--text); margin-top: 0; }
+    .stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; margin-top: 52px; }
+    .stat { border-top: 1px solid var(--line); padding-top: 17px; }
+    .stat strong { display: block; color: var(--lime); font-size: 32px; }
+    .stat span { font: 9px "DM Mono"; color: var(--muted); letter-spacing: .08em; }
+
+    .card-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 15px; }
+    .card {
+      background: linear-gradient(145deg,#1a1d17,#151712);
+      border: 1px solid var(--line);
+      padding: 25px;
+      min-height: 220px;
+      position: relative;
+      overflow: hidden;
+      transition: transform .4s var(--ease),border-color .3s;
+    }
+    .card::after {
+      content: "";
+      position: absolute;
+      width: 140px;
+      height: 140px;
+      right: -90px;
+      bottom: -90px;
+      border: 1px solid #c7f36b33;
+      border-radius: 50%;
+      transition: transform .6s;
+    }
+    .card:hover { transform: translateY(-7px); border-color: #829c4f; }
+    .card:hover::after { transform: scale(2.2); }
+    .card-no { font: 10px "DM Mono"; color: var(--lime); letter-spacing: .1em; }
+    .card h3 { font-size: 18px; margin: 24px 0 9px; letter-spacing: -.04em; }
+    .card p { font-size: 12px; color: var(--muted); margin: 0; line-height: 1.8; }
+    .chips { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 17px; }
+    .chips span { font: 9px "DM Mono"; padding: 6px 8px; border: 1px solid var(--line); color: #c8cdbf; }
+
+    .skills-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+    .skill-card {
+      padding: 26px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      min-height: 190px;
+      transition: border-color .3s,transform .35s;
+    }
+    .skill-card:hover { border-color: #829c4f; transform: translateY(-4px); }
+    .skill-group { font: 9px "DM Mono"; color: var(--lime); letter-spacing: .1em; }
+    .skill-card h3 { font-size: 19px; margin: 17px 0 7px; }
+    .skill-card p { font-size: 12px; color: var(--muted); margin: 0; }
+
+    .work-intro { display: flex; justify-content: space-between; align-items: end; gap: 30px; }
+    .work-intro p { max-width: 390px; color: var(--muted); font-size: 13px; }
+    .repo-toolbar {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      align-items: center;
+      border-top: 1px solid var(--line);
+      padding: 17px 0;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+    .project-add-btn {
+      border: 1px solid var(--lime);
+      background: var(--lime);
+      color: #15190e;
+      padding: 11px 15px;
+      font: 10px "DM Mono";
+      letter-spacing: .06em;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform .25s,background .25s;
+    }
+    .project-add-btn:hover { transform: translateY(-3px); background: var(--lime-soft); }
+    .project-form-panel {
+      display: none;
+      background: var(--surface-2);
+      border: 1px solid #596b3d;
+      padding: 24px;
+      margin: 8px 0 22px;
+    }
+    .project-form-panel.open { display: block; }
+    .project-form-panel h3 { margin: 0 0 5px; font-size: 20px; }
+    .project-form-panel>p { margin: 0 0 18px; color: var(--muted); font-size: 12px; }
+    .project-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .project-form label {
+      display: grid;
+      gap: 6px;
+      color: #cbd1bf;
+      font: 9px "DM Mono";
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .project-form input,.project-form textarea {
+      width: 100%;
+      border: 1px solid var(--line);
+      background: #10130e;
+      color: var(--text);
+      padding: 12px;
+      font: 12px Manrope;
+      outline: none;
+    }
+    .project-form input:focus,.project-form textarea:focus { border-color: var(--lime); }
+    .project-form .full { grid-column: 1/-1; }
+    .project-form textarea { min-height: 78px; resize: vertical; }
+    .form-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 15px; }
+    .form-message { font-size: 11px; color: var(--lime); min-height: 18px; }
+    .project-remove {
+      align-self: flex-start;
+      margin-top: 12px;
+      border: 1px solid #704d45;
+      color: #e7a99a;
+      background: transparent;
+      padding: 7px 9px;
+      font: 9px "DM Mono";
+      cursor: pointer;
+    }
+    .repo-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 15px; }
+    .project {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 23px;
+      min-height: 270px;
+      display: flex;
+      flex-direction: column;
+      transition: transform .35s var(--ease),border-color .3s;
+    }
+    .project:hover { transform: translateY(-6px); border-color: #829c4f; }
+    .project h3 { font-size: 18px; margin: 20px 0 8px; }
+    .project p { font-size: 12px; color: var(--muted); line-height: 1.8; flex: 1; }
+    .project-meta { display: flex; gap: 12px; flex-wrap: wrap; color: #9ea591; font: 9px "DM Mono"; margin: 15px 0; }
+    .project-links { display: flex; gap: 16px; border-top: 1px solid var(--line); padding-top: 14px; font-size: 10px; font-weight: 800; }
+    .project-links a:hover,.text-link:hover { color: var(--lime-soft); }
+    .disabled { opacity: .4; pointer-events: none; }
+    .repo-state { grid-column: 1/-1; padding: 22px; border: 1px dashed var(--line); color: var(--muted); font-size: 13px; }
+    .text-link { color: var(--lime); font: 10px "DM Mono"; letter-spacing: .07em; }
+
+    .cert-intro,.note { max-width: 650px; color: var(--muted); font-size: 13px; margin: -12px 0 28px; }
+    .certificate { min-height: 205px; display: flex; flex-direction: column; }
+    .certificate h3 { font-size: 16px; margin: 16px 0 6px; }
+    .certificate a { margin-top: auto; padding-top: 17px; color: var(--lime); font: 10px "DM Mono"; }
+    .cert-icon { font-size: 25px; color: var(--lime); }
+
+    .timeline { border-top: 1px solid var(--line); }
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 190px 1fr;
+      gap: 28px;
+      padding: 25px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .timeline-item>span { color: var(--lime); }
+    .timeline-item h3 { font-size: 17px; margin: 0 0 5px; }
+    .timeline-item p { font-size: 12px; color: var(--muted); margin: 0; }
+    .timeline-item small { display: block; color: #858b7c; margin-top: 8px; }
+
+    .cv-panel {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+      padding: 30px;
+      background: var(--surface-2);
+      border: 1px solid #465236;
+      margin-top: 35px;
+    }
+    .cv-panel h3 { font-size: 22px; margin: 5px 0; }
+    .cv-panel p { font-size: 12px; color: var(--muted); margin: 0; }
+    .cv-panel .actions { flex-shrink: 0; }
+    .cv-panel .cv-status { width: 100%; margin: 8px 0 0; color: var(--muted); }
+    .cv-file-input { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+    .cv-upload-label { cursor: pointer; }
+
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 45px; }
+    .contact-title { font-size: clamp(48px,7vw,86px); line-height: .97; letter-spacing: -.08em; margin: 0; font-weight: 800; }
+    .contact-title span { color: var(--lime); }
+    .contact-copy { font-size: 13px; color: var(--muted); max-width: 430px; }
+    .contact-links { display: grid; margin-top: 24px; }
+    .contact-link {
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 15px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 12px;
+    }
+    .contact-link span { color: var(--muted); }
+    .contact-link strong { font-size: 11px; }
+    .contact-link:hover strong { color: var(--lime); }
+    .socials { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 24px; font-size: 12px; }
+    .socials a:hover { color: var(--lime); }
+    .footer { min-height: 90px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .footer small { font-size: 9px; color: var(--muted); }
+    .back-top { font: 10px "DM Mono"; color: var(--lime); }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .85s var(--ease),transform .85s var(--ease);
+    }
+    .reveal.in-view { opacity: 1; transform: translateY(0); }
+    .reveal[data-delay="1"] { transition-delay: .1s; }
+    .reveal[data-delay="2"] { transition-delay: .2s; }
+    .reveal[data-delay="3"] { transition-delay: .3s; }
+    .trace-wrap {
+      position: absolute;
+      right: 0;
+      top: 20%;
+      width: 180px;
+      height: 360px;
+      opacity: .8;
+      pointer-events: none;
+    }
+    .trace-wrap svg { width: 100%; height: 100%; overflow: visible; }
+    .trace-path {
+      fill: none;
+      stroke: var(--lime);
+      stroke-width: 1.2;
+      stroke-linecap: round;
+      stroke-dasharray: 900;
+      stroke-dashoffset: 900;
+      transition: stroke-dashoffset 2.4s var(--ease);
+    }
+    .trace-wrap.in-view .trace-path { stroke-dashoffset: 0; }
+
+    .cursor-dot,.cursor-ring {
+      position: fixed;
+      left: 0;
+      top: 0;
+      pointer-events: none;
+      z-index: 1000;
+      opacity: 0;
+      transform: translate(-50%,-50%);
+      border-radius: 50%;
+    }
+    .cursor-dot { width: 5px; height: 5px; background: var(--lime); }
+    .cursor-ring {
+      width: 34px;
+      height: 34px;
+      border: 1px solid #c7f36b99;
+      transition: width .25s,height .25s,border-color .25s,background .25s;
+    }
+    body.cursor-ready .cursor-dot,body.cursor-ready .cursor-ring { opacity: 1; }
+    body.cursor-hover .cursor-ring { width: 58px; height: 58px; background: #c7f36b16; border-color: var(--lime); }
+
+    @media(hover:hover) and (pointer:fine) { body,a,button { cursor: none; } }
+    @media(prefers-reduced-motion:reduce) {
+      *,*::before,*::after {
+        scroll-behavior: auto!important;
+        animation-duration: .01ms!important;
+        animation-iteration-count: 1!important;
+        transition-duration: .01ms!important;
+      }
+      .reveal { opacity: 1; transform: none; }
+      .trace-path { stroke-dashoffset: 0; }
+      .cursor-dot,.cursor-ring { display: none!important; }
+    }
+    @media(max-width:900px) {
+      nav { gap: 13px; }
+      .availability { display: none; }
+      .hero { grid-template-columns: 1fr; gap: 35px; min-height: auto; padding-block: 75px 90px; }
+      .hero-art { height: 380px; }
+      .about-grid { grid-template-columns: 1fr; gap: 15px; }
+      .card-grid,.repo-grid { grid-template-columns: repeat(2,1fr); }
+      .work-intro { display: block; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .trace-wrap { width: 120px; opacity: .35; }
+    }
+    @media(max-width:620px) {
+      .wrap { width: calc(100% - 34px); }
+      .topbar { height: 70px; }
+      nav {
+        display: none;
+        position: absolute;
+        top: 69px;
+        left: 0;
+        right: 0;
+        padding: 20px 18px;
+        background: #171915;
+        border-bottom: 1px solid var(--line);
+        flex-direction: column;
+        gap: 17px;
+      }
+      nav.open { display: flex; }
+      .menu-toggle { display: block; }
+      .hero { padding-block: 65px 75px; }
+      .hero h1 { font-size: clamp(53px,15vw,78px); }
+      .hero-copy { font-size: 14px; }
+      .hero-art { height: 290px; }
+      .glass-orb { width: 155px; }
+      .glass-ring { width: 245px; height: 245px; }
+      .glass-ring.r2 { width: 200px; height: 310px; }
+      .hero-meta { margin-top: 36px; gap: 13px; }
+      .content { padding-block: 78px; }
+      .section-head { margin-bottom: 30px; }
+      .section-head .mono:last-child { display: none; }
+      .card-grid,.repo-grid,.skills-layout { grid-template-columns: 1fr; }
+      .stats { gap: 8px; }
+      .stat strong { font-size: 25px; }
+      .stat span { font-size: 8px; }
+      .repo-toolbar { align-items: flex-start; flex-direction: column; }
+      .timeline-item { grid-template-columns: 1fr; gap: 7px; }
+      .cv-panel { align-items: flex-start; flex-direction: column; padding: 22px; }
+      .cv-panel .actions { width: 100%; }
+      .cv-panel .btn { flex: 1; }
+      .contact-title { font-size: 58px; }
+      .footer { padding: 22px 0; flex-wrap: wrap; }
+      .footer small { order: 3; width: 100%; }
+      .cursor-dot,.cursor-ring { display: none; }
+      .project-form { grid-template-columns: 1fr; }
+      .project-form .full { grid-column: auto; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <header class="topbar wrap">
+    <a class="brand" href="#home" aria-label="Nashita home">N<span>.</span></a>
+
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="availability" href="#contact"><i></i> Open to opportunities</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+        <section class="hero wrap" id="home">
+      <div class="hero-content">
+        <p class="eyebrow reveal">WEB DEVELOPER · DIGITAL CREATIVE</p>
+        <h1 class="reveal">Building<br><span class="stroke">digital</span><br><span class="lime">experiences.</span></h1>
+        <p class="hero-copy reveal">
+          Hi, I'm <strong>Nashita</strong> — a Web Developer passionate about creating
+          modern, responsive and user-friendly websites. I also explore Digital
+          Marketing to help businesses grow online.
+        </p>
+
+        <div class="actions reveal">
+          <a class="btn btn-primary magnetic" href="#projects">Explore my work <span>↗</span></a>
+          <a class="btn btn-ghost magnetic" href="#contact">Let's connect <span>↗</span></a>
+        </div>
+
+        <div class="hero-meta reveal">
+          <span class="mono">BASED IN BANGLADESH</span>
+          <span class="mono">AVAILABLE FOR OPPORTUNITIES</span>
+        </div>
+      </div>
+
+      <div class="hero-art parallax" aria-label="Interactive abstract glass artwork">
+        <div class="art-grid"></div>
+        <div class="glass-ring"></div>
+        <div class="glass-ring r2"></div>
+        <div class="glass-orb" id="glass-orb"></div>
+        <div class="shard-layer" id="shard-layer"></div>
+        <span class="art-cross">✳</span>
+        <div class="art-label">
+          <span class="mono">CREATIVE DEVELOPMENT</span>
+          <span class="mono">01 / 04</span>
+        </div>
+      </div>
+
+      <div class="scroll-cue mono">SCROLL TO EXPLORE</div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>WEB DEVELOPMENT ✳ DIGITAL MARKETING ✳ FRONTEND DESIGN ✳ RESPONSIVE WEBSITES ✳ SEO ✳ CREATIVE TECHNOLOGY ✳</span>
+        <span>WEB DEVELOPMENT ✳ DIGITAL MARKETING ✳ FRONTEND DESIGN ✳ RESPONSIVE WEBSITES ✳ SEO ✳ CREATIVE TECHNOLOGY ✳</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="content" id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-index">01 / ABOUT ME</span>
+          <span class="mono">A LITTLE INTRODUCTION</span>
+        </div>
+
+        <div class="about-grid">
+          <div>
+            <h2 class="section-title reveal">Curious mind.<br><em>Creative builder.</em></h2>
+            <div class="stats reveal">
+              <div class="stat"><strong>01+</strong><span>YEAR OF LEARNING</span></div>
+              <div class="stat"><strong>02</strong><span>CORE INTERESTS</span></div>
+              <div class="stat"><strong>∞</strong><span>IDEAS TO BUILD</span></div>
+            </div>
+          </div>
+
+          <div class="about-copy reveal">
+            <p class="lead">I enjoy turning ideas into meaningful digital experiences through design, development and continuous learning.</p>
+            <p>
+              I'm a Computer Science and Engineering student at IUBAT, developing
+              my skills in frontend and full-stack web development. I enjoy working
+              with modern technologies, solving practical problems and building
+              projects that people can actually use.
+            </p>
+            <p>
+              Alongside development, I'm interested in Digital Marketing, SEO and
+              how businesses can grow through technology. I'm continuously
+              learning, experimenting and improving through hands-on projects.
+            </p>
+            <a class="text-link" href="#contact">LET'S BUILD SOMETHING TOGETHER ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="content" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-index">02 / SERVICES</span>
+          <span class="mono">WHAT I CAN HELP WITH</span>
+        </div>
+
+        <h2 class="section-title reveal">Ideas into<br><em>digital solutions.</em></h2>
+
+        <div class="card-grid">
+          <article class="card reveal">
+            <span class="card-no">01 / WEB</span>
+            <h3>Website Design & Development</h3>
+            <p>Modern, responsive and user-friendly websites designed to create a strong online presence.</p>
+            <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div>
+          </article>
+
+          <article class="card reveal">
+            <span class="card-no">02 / E-COMMERCE</span>
+            <h3>E-commerce Websites</h3>
+            <p>Clean online store experiences with thoughtful layouts, product presentation and usability.</p>
+            <div class="chips"><span>Store Design</span><span>Responsive UI</span><span>Frontend</span></div>
+          </article>
+
+          <article class="card reveal">
+            <span class="card-no">03 / DIGITAL</span>
+            <h3>Digital Marketing</h3>
+            <p>Digital presence support through content planning, social media and marketing fundamentals.</p>
+            <div class="chips"><span>Social Media</span><span>Content</span><span>SEO Basics</span></div>
+          </article>
+
+          <article class="card reveal">
+            <span class="card-no">04 / EXPERIENCE</span>
+            <h3>UI & Responsive Design</h3>
+            <p>Layouts and interfaces focused on clarity, accessibility and consistent experiences across devices.</p>
+            <div class="chips"><span>UI Design</span><span>Mobile First</span><span>UX</span></div>
+          </article>
+
+          <article class="card reveal">
+            <span class="card-no">05 / OPTIMIZATION</span>
+            <h3>Website Improvement</h3>
+            <p>Practical improvements to website structure, usability, responsiveness and basic on-page SEO.</p>
+            <div class="chips"><span>SEO Basics</span><span>Performance</span><span>Accessibility</span></div>
+          </article>
+
+          <article class="card reveal">
+            <span class="card-no">06 / COLLABORATION</span>
+            <h3>Creative Collaboration</h3>
+            <p>Working with people and businesses to understand ideas and turn them into useful web experiences.</p>
+            <div class="chips"><span>Communication</span><span>Problem Solving</span><span>Teamwork</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="content" id="skills">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-index">03 / SKILLS</span>
+          <span class="mono">TOOLS & TECHNOLOGIES</span>
+        </div>
+
+        <h2 class="section-title reveal">Tools I use.<br><em>Skills I grow.</em></h2>
+
+        <div class="skills-layout">
+          <article class="skill-card reveal">
+            <span class="skill-group">01 / FRONTEND</span>
+            <h3>Web Development</h3>
+            <p>HTML5 · CSS3 · JavaScript · React · Responsive Web Design · Tailwind CSS</p>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="skill-group">02 / BACKEND & TOOLS</span>
+            <h3>Development Tools</h3>
+            <p>REST APIs · Git · GitHub · VS Code · Basic Node.js · Database Fundamentals</p>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="skill-group">03 / DIGITAL</span>
+            <h3>Digital Marketing</h3>
+            <p>SEO Fundamentals · Social Media Marketing · Content Planning · Digital Presence</p>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="skill-group">04 / PROFESSIONAL</span>
+            <h3>Working Skills</h3>
+            <p>Problem Solving · Communication · Research · Continuous Learning · Team Collaboration</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="content" id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-index">04 / SELECTED WORK</span>
+          <span class="mono">PROJECTS & EXPERIMENTS</span>
+        </div>
+
+        <div class="work-intro">
+          <h2 class="section-title reveal">Selected work.<br><em>Real builds.</em></h2>
+          <p class="reveal">
+            Explore projects here, open a live website when available, or inspect
+            source code directly on GitHub. Public repositories load automatically.
+          </p>
+        </div>
+
+        <div class="repo-toolbar">
+          <span class="mono" id="repo-count">LOADING PUBLIC REPOSITORIES…</span>
+          <div class="actions">
+            <button class="project-add-btn" id="toggle-project-form" type="button" aria-expanded="false">＋ ADD NEW PROJECT</button>
+            <a class="text-link" href="https://github.com/Nashita522?tab=repositories" target="_blank" rel="noopener noreferrer">VIEW ALL ON GITHUB ↗</a>
+          </div>
+        </div>
+
+        <div class="project-form-panel" id="project-form-panel" aria-hidden="true">
+          <h3>Add a new project</h3>
+          <p>Enter your project details below. You do not need to edit the HTML code to add a project here.</p>
+
+          <form class="project-form" id="project-form">
+            <label>
+              Project name *
+              <input type="text" name="title" placeholder="e.g. My Portfolio Website" required maxlength="90">
+            </label>
+
+            <label>
+              Category / Technology
+              <input type="text" name="category" placeholder="e.g. React · Frontend">
+            </label>
+
+            <label class="full">
+              Project description *
+              <textarea name="description" placeholder="Write a short description about your project..." required maxlength="400"></textarea>
+            </label>
+
+            <label>
+              GitHub repository URL
+              <input type="url" name="github" placeholder="https://github.com/username/project">
+            </label>
+
+            <label>
+              Live demo URL
+              <input type="url" name="demo" placeholder="https://your-live-website.com">
+            </label>
+
+            <label class="full">
+              Project image URL (optional)
+              <input type="url" name="image" placeholder="https://example.com/project-image.jpg">
+            </label>
+          </form>
+
+          <div class="form-actions">
+            <button class="project-add-btn" type="submit" form="project-form">SAVE PROJECT</button>
+            <button class="project-add-btn" type="button" id="cancel-project-form" style="background:transparent;color:var(--text);border-color:var(--line)">CANCEL</button>
+            <span class="form-message" id="project-form-message" role="status"></span>
+          </div>
+        </div>
+
+        <div class="repo-grid" id="repo-grid">
+          <div class="repo-state">Loading projects from GitHub…</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section class="content" id="certificates">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-index">05 / CERTIFICATES</span>
+          <span class="mono">LEARNING & ACHIEVEMENTS</span>
+        </div>
+
+        <h2 class="section-title reveal">Learning never<br><em>stops.</em></h2>
+        <p class="cert-intro reveal">
+          A collection of courses, certifications and learning achievements.
+          Add your certificate PDF files to the certificates folder.
+        </p>
+
+        <div class="card-grid">
+          <article class="card certificate reveal">
+            <span class="cert-icon">✳</span>
+            <span class="card-no">CERTIFICATE 01</span>
+            <h3>Add Your Certificate</h3>
+            <p>Replace this with your certificate or course name.</p>
+            <a href="assets/certificates/certificate-01.pdf" target="_blank" rel="noopener noreferrer">VIEW CERTIFICATE ↗</a>
+          </article>
+
+          <article class="card certificate reveal">
+            <span class="cert-icon">✳</span>
+            <span class="card-no">CERTIFICATE 02</span>
+            <h3>Add Your Certificate</h3>
+            <p>Replace this with your certificate or course name.</p>
+            <a href="assets/certificates/certificate-02.pdf" target="_blank" rel="noopener noreferrer">VIEW CERTIFICATE ↗</a>
+          </article>
+
+          <article class="card certificate reveal">
+            <span class="cert-icon">✳</span>
+            <span class="card-no">CERTIFICATE 03</span>
+            <h3>Add Your Certificate</h3>
+            <p>Replace this with your certificate or course name.</p>
+            <a href="assets/certificates/certificate-03.pdf" target="_blank" rel="noopener noreferrer">VIEW CERTIFICATE ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="content" id="journey">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-index">06 / MY JOURNEY</span>
+          <span class="mono">EDUCATION & EXPERIENCE</span>
+        </div>
+
+        <h2 class="section-title reveal">The path so<br><em>far.</em></h2>
+
+        <div class="trace-wrap" aria-hidden="true">
+          <svg viewBox="0 0 180 360">
+            <path class="trace-path" d="M150 0 C40 55 155 105 75 160 S25 270 130 360"/>
+          </svg>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="mono">EDUCATION</span>
+            <div>
+              <h3>BSc in Computer Science & Engineering</h3>
+              <p>International University of Business Agriculture and Technology (IUBAT)</p>
+              <small>Undergraduate studies · Bangladesh</small>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="mono">WEB DEVELOPMENT</span>
+            <div>
+              <h3>Independent Projects & Practical Development</h3>
+              <p>Building responsive websites, frontend experiences and full-stack application projects.</p>
+              <small>Hands-on learning · Portfolio projects</small>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="mono">DIGITAL MARKETING</span>
+            <div>
+              <h3>Digital Marketing Learning</h3>
+              <p>Exploring SEO, social media, content strategy and digital growth fundamentals.</p>
+              <small>Continuous learning</small>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CV -->
+    <section class="content" id="cv">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-index">07 / MY CV</span>
+          <span class="mono">PROFESSIONAL OVERVIEW</span>
+        </div>
+
+        <h2 class="section-title reveal">My experience<br><em>in detail.</em></h2>
+
+        <div class="cv-panel reveal">
+          <div>
+            <span class="card-no">CURRICULUM VITAE</span>
+            <h3>Upload or update my CV</h3>
+            <p>Select a PDF from your device. It will be saved in this browser and remain available until you replace or clear it.</p>
+            <p class="cv-status" id="cv-status" role="status">No CV uploaded yet.</p>
+          </div>
+
+          <div class="actions">
+            <a class="btn btn-primary" id="cv-preview" href="#" target="_blank" rel="noopener noreferrer" hidden>Preview CV ↗</a>
+            <a class="btn btn-ghost" id="cv-download" href="#" download hidden>Download CV ↓</a>
+            <label class="btn btn-ghost cv-upload-label" for="cv-file">Add / Update CV ↑</label>
+            <input class="cv-file-input" id="cv-file" type="file" accept="application/pdf,.pdf">
+            <button class="btn btn-ghost" id="cv-remove" type="button" hidden>Remove CV ×</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="content" id="contact">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="section-index">08 / CONTACT</span>
+          <span class="mono">LET'S CONNECT</span>
+        </div>
+
+        <div class="contact-grid">
+          <h2 class="contact-title reveal">
+            Have an idea?<br>
+            <span>Let's build</span><br>
+            something.
+          </h2>
+
+          <div class="reveal">
+            <p class="contact-copy">
+              I'm open to suitable opportunities, internships, collaborations
+              and interesting projects. Feel free to reach out.
+            </p>
+
+            <div class="contact-links">
+              <a class="contact-link" href="mailto:YOUR_EMAIL@example.com">
+                <span>Email</span>
+                <strong>mnashita522@gmail.com ↗</strong>
+              </a>
+
+              <a class="contact-link" href="https://github.com/Nashita522" target="_blank" rel="noopener noreferrer">
+                <span>GitHub</span>
+                <strong>Explore my code ↗</strong>
+              </a>
+
+              <a class="contact-link" href="https://www.linkedin.com/in/musarrat-nashita-a436a7204/" target="_blank" rel="noopener noreferrer">
+                <span>LinkedIn</span>
+                <strong>Let's connect ↗</strong>
+              </a>
+            </div>
+
+            <div class="socials">
+              <a href="https://github.com/Nashita522" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/musarrat-nashita-a436a7204/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a href="mnashita522@gmail.com">Email ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer wrap">
+    <a class="brand" href="#home">N<span>.</span></a>
+    <small>DESIGNED & BUILT WITH PURPOSE · © <span id="year"></span> MUSARRAT NASHITA</small>
+    <a class="back-top" href="#home">BACK TO TOP ↑</a>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    "use strict";
+
+    // =========================================
+    // BASIC SETTINGS
+    // =========================================
+
+    const GITHUB_USERNAME = "Nashita522";
+    const CUSTOM_PROJECTS_KEY = "nashita_portfolio_custom_projects_v1";
+
+    const repoGrid = document.getElementById("repo-grid");
+    const repoCount = document.getElementById("repo-count");
+
+    const projectPanel = document.getElementById("project-form-panel");
+    const projectToggle = document.getElementById("toggle-project-form");
+    const projectForm = document.getElementById("project-form");
+    const projectMessage = document.getElementById("project-form-message");
+
+    const reducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    let githubProjects = [];
+
+    // =========================================
+    // SECURITY HELPERS
+    // =========================================
+
+    function escapeHTML(value) {
+      return String(value).replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#039;"
+      })[char]);
+    }
+
+    function safeHttpUrl(value) {
+      try {
+        const url = new URL(String(value || ""));
+
+        if (url.protocol === "http:" || url.protocol === "https:") {
+          return url.href;
+        }
+
+        return "";
+      } catch {
+        return "";
+      }
+    }
+
+    // =========================================
+    // CUSTOM PROJECT STORAGE
+    // =========================================
+
+    function getCustomProjects() {
+      try {
+        const stored = JSON.parse(
+          localStorage.getItem(CUSTOM_PROJECTS_KEY) || "[]"
+        );
+
+        return Array.isArray(stored) ? stored : [];
+      } catch {
+        return [];
+      }
+    }
+
+    // =========================================
+    // DISPLAY ALL PROJECTS
+    // =========================================
+
+    function renderProjects() {
+      const customProjects = getCustomProjects();
+
+      const githubNames = new Set(
+        githubProjects.map(repo => String(repo.name).toLowerCase())
+      );
+
+      const additions = customProjects.filter(project =>
+        !githubNames.has(String(project.title).toLowerCase())
+      );
+
+      const total = githubProjects.length + additions.length;
+
+      repoCount.textContent =
+        `${total} PROJECTS · ${githubProjects.length} FROM GITHUB · ${additions.length} MANUALLY ADDED`;
+
+      // GitHub project cards
+      const githubCards = githubProjects.map((repo, index) => {
+        const name = escapeHTML(
+          String(repo.name || "Project").replace(/[-_]/g, " ")
+        );
+
+        const description = escapeHTML(
+          repo.description || "A project from my development portfolio."
+        );
+
+        const language = escapeHTML(repo.language || "Development");
+
+        const demoUrl = safeHttpUrl(repo.homepage);
+
+        const demo = demoUrl
+          ? `<a href="${escapeHTML(demoUrl)}" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a>`
+          : `<span class="disabled">NO LIVE DEMO</span>`;
+
+        return `
+          <article class="project reveal in-view"
+            style="transition-delay:${Math.min(index, 5) * 45}ms">
+
+            <span class="card-no">
+              GITHUB PROJECT / ${language.toUpperCase()}
+            </span>
+
+            <h3>${name}</h3>
+
+            <p>${description}</p>
+
+            <div class="project-meta">
+              <span>${language}</span>
+              <span>★ ${Number(repo.stargazers_count) || 0}</span>
+              <span>⑂ ${Number(repo.forks_count) || 0}</span>
+            </div>
+
+            <div class="project-links">
+              ${demo}
+
+              <a href="${escapeHTML(repo.html_url)}"
+                target="_blank"
+                rel="noopener noreferrer">
+                GITHUB REPO ↗
+              </a>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      // Manually added project cards
+      const customCards = additions.map(project => {
+        const github = safeHttpUrl(project.github);
+        const demo = safeHttpUrl(project.demo);
+        const image = safeHttpUrl(project.image);
+
+        const imageMarkup = image
+          ? `
+            <img
+              src="${escapeHTML(image)}"
+              alt="${escapeHTML(project.title)} preview"
+              loading="lazy"
+              style="width:100%;height:125px;object-fit:cover;margin:0 0 14px;border:1px solid var(--line)"
+            >
+          `
+          : "";
+
+        const links = `
+          ${demo
+            ? `<a href="${escapeHTML(demo)}" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a>`
+            : ""}
+
+          ${github
+            ? `<a href="${escapeHTML(github)}" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>`
+            : ""}
+        `;
+
+        return `
+          <article class="project reveal in-view">
+
+            <span class="card-no">
+              ADDED PROJECT / ${escapeHTML(project.category || "PORTFOLIO")}
+            </span>
+
+            ${imageMarkup}
+
+            <h3>${escapeHTML(project.title)}</h3>
+
+            <p>${escapeHTML(project.description)}</p>
+
+            <div class="project-meta">
+              <span>${escapeHTML(project.category || "Personal project")}</span>
+            </div>
+
+            <div class="project-links">
+              ${links || "<span>PROJECT DETAILS</span>"}
+            </div>
+
+            <button
+              class="project-remove"
+              type="button"
+              data-remove-project="${escapeHTML(project.id)}">
+              REMOVE FROM THIS BROWSER
+            </button>
+
+          </article>
+        `;
+      }).join("");
+
+      repoGrid.innerHTML =
+        githubCards + customCards ||
+        `<div class="repo-state">
+          No projects found yet. Add a public repository to GitHub
+          or use Add New Project.
+        </div>`;
+
+      // Remove custom project
+      repoGrid.querySelectorAll("[data-remove-project]").forEach(button => {
+        button.addEventListener("click", () => {
+          const remaining = getCustomProjects().filter(
+            item => item.id !== button.dataset.removeProject
+          );
+
+          localStorage.setItem(
+            CUSTOM_PROJECTS_KEY,
+            JSON.stringify(remaining)
+          );
+
+          renderProjects();
+        });
+      });
+    }
+
+    // =========================================
+    // LOAD ALL PUBLIC GITHUB REPOSITORIES
+    // =========================================
+
+    async function loadProjects() {
+      try {
+        let page = 1;
+        let allRepos = [];
+        let keepGoing = true;
+
+        while (keepGoing) {
+          const response = await fetch(
+            `https://api.github.com/users/${encodeURIComponent(GITHUB_USERNAME)}/repos?sort=updated&per_page=100&type=owner&page=${page}`,
+            {
+              headers: {
+                "Accept": "application/vnd.github+json"
+              }
+            }
+          );
+
+          if (!response.ok) {
+            throw new Error("GitHub request failed: " + response.status);
+          }
+
+          const batch = await response.json();
+
+          allRepos = allRepos.concat(batch);
+
+          keepGoing = batch.length === 100;
+          page++;
+
+          // Safety limit
+          if (page > 20) {
+            break;
+          }
+        }
+
+        githubProjects = allRepos.sort(
+          (a, b) => new Date(b.updated_at) - new Date(a.updated_at)
+        );
+
+        renderProjects();
+
+      } catch (error) {
+        console.error("GitHub projects could not load:", error);
+
+        repoCount.textContent = "GITHUB PROJECT FEED · CONNECTION ISSUE";
+
+        renderProjects();
+
+        if (!repoGrid.children.length) {
+          repoGrid.innerHTML = `
+            <div class="repo-state">
+              Could not load GitHub projects right now.
+              <a class="text-link"
+                href="https://github.com/${GITHUB_USERNAME}?tab=repositories"
+                target="_blank"
+                rel="noopener noreferrer">
+                OPEN GITHUB ↗
+              </a>
+            </div>
+          `;
+        }
+      }
+    }
+
+    // =========================================
+    // ADD NEW PROJECT BUTTON
+    // =========================================
+
+    function closeProjectForm() {
+      projectPanel.classList.remove("open");
+
+      projectPanel.setAttribute("aria-hidden", "true");
+
+      projectToggle.setAttribute("aria-expanded", "false");
+    }
+
+    projectToggle.addEventListener("click", () => {
+      const isOpen = projectPanel.classList.contains("open");
+
+      projectPanel.classList.toggle("open", !isOpen);
+
+      projectPanel.setAttribute(
+        "aria-hidden",
+        String(isOpen)
+      );
+
+      projectToggle.setAttribute(
+        "aria-expanded",
+        String(!isOpen)
+      );
+
+      if (!isOpen) {
+        projectPanel.scrollIntoView({
+          behavior: reducedMotion ? "auto" : "smooth",
+          block: "nearest"
+        });
+      }
+    });
+
+    document
+      .getElementById("cancel-project-form")
+      .addEventListener("click", closeProjectForm);
+
+    // =========================================
+    // SAVE NEW PROJECT
+    // =========================================
+
+    projectForm.addEventListener("submit", event => {
+      event.preventDefault();
+
+      const data = new FormData(projectForm);
+
+      const title = String(data.get("title") || "").trim();
+
+      const description = String(
+        data.get("description") || ""
+      ).trim();
+
+      const github = safeHttpUrl(data.get("github"));
+      const demo = safeHttpUrl(data.get("demo"));
+      const image = safeHttpUrl(data.get("image"));
+
+      if (!title || !description) {
+        projectMessage.textContent =
+          "Project name and description are required.";
+
+        return;
+      }
+
+      if (
+        (data.get("github") && !github) ||
+        (data.get("demo") && !demo) ||
+        (data.get("image") && !image)
+      ) {
+        projectMessage.textContent =
+          "Please enter valid HTTP or HTTPS links.";
+
+        return;
+      }
+
+      const projects = getCustomProjects();
+
+      projects.unshift({
+        id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
+        title,
+        description,
+        category: String(data.get("category") || "").trim(),
+        github,
+        demo,
+        image
+      });
+
+      try {
+        localStorage.setItem(
+          CUSTOM_PROJECTS_KEY,
+          JSON.stringify(projects)
+        );
+      } catch {
+        projectMessage.textContent =
+          "Browser storage is full. Remove an old project and try again.";
+
+        return;
+      }
+
+      projectForm.reset();
+
+      projectMessage.textContent =
+        "Project saved successfully in this browser.";
+
+      renderProjects();
+
+      window.setTimeout(() => {
+        projectMessage.textContent = "";
+        closeProjectForm();
+      }, 1800);
+    });
+
+    // =========================================
+    // EXPLORE MY WORK BUTTON + PROJECT NAV LINKS
+    // =========================================
+
+    document.querySelectorAll('a[href="#projects"]').forEach(link => {
+      link.addEventListener("click", event => {
+        const projectsSection = document.getElementById("projects");
+
+        if (!projectsSection) {
+          return;
+        }
+
+        event.preventDefault();
+
+        history.replaceState(null, "", "#projects");
+
+        projectsSection.scrollIntoView({
+          behavior: reducedMotion ? "auto" : "smooth",
+          block: "start"
+        });
+
+        // Close mobile menu if it is open
+        const nav = document.getElementById("main-nav");
+        const menuToggle = document.getElementById("menu-toggle");
+
+        nav.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    // =========================================
+    // MOBILE NAVIGATION
+    // =========================================
+
+    const menuToggle = document.getElementById("menu-toggle");
+    const nav = document.getElementById("main-nav");
+
+    menuToggle.addEventListener("click", () => {
+      const open = nav.classList.toggle("open");
+
+      menuToggle.setAttribute(
+        "aria-expanded",
+        String(open)
+      );
+
+      menuToggle.textContent = open ? "×" : "☰";
+    });
+
+    nav.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        nav.classList.remove("open");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    // =========================================
+    // SCROLL REVEAL ANIMATION
+    // =========================================
+
+    const revealItems = document.querySelectorAll(".reveal");
+
+    if (
+      "IntersectionObserver" in window &&
+      !reducedMotion
+    ) {
+      const revealObserver = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("in-view");
+
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.12
+      });
+
+      revealItems.forEach((item, index) => {
+        item.dataset.delay = String(index % 4);
+
+        revealObserver.observe(item);
+      });
+
+    } else {
+      revealItems.forEach(item => {
+        item.classList.add("in-view");
+      });
+    }
+
+    // =========================================
+    // SVG LINE DRAWING ANIMATION
+    // =========================================
+
+    const trace = document.querySelector(".trace-wrap");
+
+    if (
+      trace &&
+      "IntersectionObserver" in window
+    ) {
+      const traceObserver = new IntersectionObserver(entries => {
+        if (entries.some(entry => entry.isIntersecting)) {
+          trace.classList.add("in-view");
+
+          traceObserver.disconnect();
+        }
+      }, {
+        threshold: 0.2
+      });
+
+      traceObserver.observe(trace);
+
+    } else if (trace) {
+      trace.classList.add("in-view");
+    }
+
+    // =========================================
+    // CUSTOM CURSOR
+    // =========================================
+
+    const finePointer = window.matchMedia(
+      "(hover:hover) and (pointer:fine)"
+    ).matches;
+
+    const dot = document.querySelector(".cursor-dot");
+    const ring = document.querySelector(".cursor-ring");
+
+    let pointerX = innerWidth / 2;
+    let pointerY = innerHeight / 2;
+
+    let ringX = pointerX;
+    let ringY = pointerY;
+
+    if (finePointer && !reducedMotion && dot && ring) {
+      document.body.classList.add("cursor-ready");
+
+      window.addEventListener("pointermove", event => {
+        pointerX = event.clientX;
+        pointerY = event.clientY;
+
+        dot.style.left = `${pointerX}px`;
+        dot.style.top = `${pointerY}px`;
+      }, {
+        passive: true
+      });
+
+      function animateCursor() {
+        ringX += (pointerX - ringX) * 0.16;
+        ringY += (pointerY - ringY) * 0.16;
+
+        ring.style.left = `${ringX}px`;
+        ring.style.top = `${ringY}px`;
+
+        requestAnimationFrame(animateCursor);
+      }
+
+      animateCursor();
+
+      document.querySelectorAll("a,button,.hero-art").forEach(element => {
+        element.addEventListener("pointerenter", () => {
+          document.body.classList.add("cursor-hover");
+        });
+
+        element.addEventListener("pointerleave", () => {
+          document.body.classList.remove("cursor-hover");
+        });
+      });
+    }
+
+    // =========================================
+    // PARALLAX EFFECT
+    // =========================================
+
+    const parallaxArt = document.querySelector(".parallax");
+
+    let parallaxFrame = false;
+
+    if (parallaxArt && !reducedMotion) {
+      window.addEventListener("scroll", () => {
+        if (parallaxFrame) {
+          return;
+        }
+
+        parallaxFrame = true;
+
+        requestAnimationFrame(() => {
+          const rect = parallaxArt.getBoundingClientRect();
+
+          const offset =
+            (rect.top + rect.height / 2 - innerHeight / 2) * 0.10;
+
+          parallaxArt.style.transform =
+            `translate3d(0,${offset}px,0)`;
+
+          parallaxFrame = false;
+        });
+
+      }, {
+        passive: true
+      });
+    }
+
+    // =========================================
+    // INTERACTIVE GLASS ORB
+    // =========================================
+
+    const heroArt = document.querySelector(".hero-art");
+    const orb = document.getElementById("glass-orb");
+    const shardLayer = document.getElementById("shard-layer");
+
+    let shardCooldown = false;
+
+    if (
+      heroArt &&
+      orb &&
+      finePointer &&
+      !reducedMotion
+    ) {
+      heroArt.addEventListener("pointermove", event => {
+        const rect = heroArt.getBoundingClientRect();
+
+        const x = (event.clientX - rect.left) / rect.width;
+        const y = (event.clientY - rect.top) / rect.height;
+
+        const rotateX = (y - 0.5) * -13;
+        const rotateY = (x - 0.5) * 16;
+
+        orb.style.transform = `
+          translate(
+            calc(-50% + ${(x - 0.5) * 25}px),
+            calc(-50% + ${(y - 0.5) * 22}px)
+          )
+          rotateX(${rotateX}deg)
+          rotateY(${rotateY}deg)
+        `;
+
+        orb.style.filter =
+          `drop-shadow(${(x - 0.5) * 18}px ${(y - 0.5) * 18 + 28}px 28px #0008)`;
+      });
+
+      heroArt.addEventListener("pointerleave", () => {
+        orb.style.transform = "translate(-50%,-50%)";
+        orb.style.filter = "";
+      });
+    }
+
+    // =========================================
+    // GLASS SHARD CLICK EFFECT
+    // =========================================
+
+    function burstGlass() {
+      if (
+        !shardLayer ||
+        !heroArt ||
+        !orb ||
+        shardCooldown ||
+        reducedMotion
+      ) {
+        return;
+      }
+
+      shardCooldown = true;
+
+      const rect = heroArt.getBoundingClientRect();
+
+      const centerX = rect.width / 2;
+      const centerY = rect.height / 2;
+
+      for (let i = 0; i < 19; i++) {
+        const shard = document.createElement("i");
+
+        shard.className = "shard";
+
+        const angle =
+          (Math.PI * 2 * i / 19) + Math.random() * 0.22;
+
+        const distance = 70 + Math.random() * 150;
+
+        const width = 5 + Math.random() * 9;
+        const height = 10 + Math.random() * 19;
+
+        shard.style.left =
+          `${centerX + Math.cos(angle) * 20}px`;
+
+        shard.style.top =
+          `${centerY + Math.sin(angle) * 20}px`;
+
+        shard.style.setProperty("--w", `${width}px`);
+        shard.style.setProperty("--h", `${height}px`);
+
+        shard.style.setProperty(
+          "--dx",
+          `${Math.cos(angle) * distance}px`
+        );
+
+        shard.style.setProperty(
+          "--dy",
+          `${Math.sin(angle) * distance}px`
+        );
+
+        shard.style.setProperty(
+          "--rot",
+          `${Math.random() * 260 - 130}deg`
+        );
+
+        shardLayer.appendChild(shard);
+
+        shard.addEventListener(
+          "animationend",
+          () => shard.remove(),
+          { once: true }
+        );
+      }
+
+      orb.animate([
+        {
+          transform: "translate(-50%,-50%) scale(1)",
+          filter: "brightness(1)"
+        },
+        {
+          transform: "translate(-50%,-50%) scale(.88)",
+          filter: "brightness(1.6)"
+        },
+        {
+          transform: "translate(-50%,-50%) scale(1)",
+          filter: "brightness(1)"
+        }
+      ], {
+        duration: 480,
+        easing: "ease-out"
+      });
+
+      window.setTimeout(() => {
+        shardCooldown = false;
+      }, 1100);
+    }
+
+    if (heroArt) {
+      heroArt.addEventListener("click", burstGlass);
+
+      heroArt.addEventListener("keydown", event => {
+        if (
+          event.key === "Enter" ||
+          event.key === " "
+        ) {
+          event.preventDefault();
+
+          burstGlass();
+        }
+      });
+
+      heroArt.setAttribute("role", "button");
+      heroArt.setAttribute("tabindex", "0");
+
+      heroArt.setAttribute(
+        "aria-label",
+        "Decorative glass artwork. Activate for a glass shard animation."
+      );
+    }
+
+    // =========================================
+    // CURRENT YEAR
+    // =========================================
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    // =========================================
+    // START GITHUB PROJECT LOADING
+    // =========================================
+
+    loadProjects();
+
+    // =========================================
+    // CV PDF UPLOAD
+    // =========================================
+
+    const CV_STORAGE_KEY = "nashita_portfolio_cv_v1";
+    const cvInput = document.getElementById("cv-file");
+    const cvPreview = document.getElementById("cv-preview");
+    const cvDownload = document.getElementById("cv-download");
+    const cvRemove = document.getElementById("cv-remove");
+    const cvStatus = document.getElementById("cv-status");
+
+    let uploadedCvUrl = "";
+
+    function showUploadedCv(cv) {
+      if (uploadedCvUrl) {
+        URL.revokeObjectURL(uploadedCvUrl);
+      }
+
+      const bytes = Uint8Array.from(atob(cv.data), char => char.charCodeAt(0));
+      const pdfBlob = new Blob([bytes], { type: "application/pdf" });
+      uploadedCvUrl = URL.createObjectURL(pdfBlob);
+
+      cvPreview.href = uploadedCvUrl;
+      cvDownload.href = uploadedCvUrl;
+      cvDownload.download = cv.name || "Nashita-CV.pdf";
+      cvPreview.hidden = false;
+      cvDownload.hidden = false;
+      cvRemove.hidden = false;
+      cvStatus.textContent = `CV ready: ${cv.name}`;
+    }
+
+    function clearUploadedCv() {
+      if (uploadedCvUrl) {
+        URL.revokeObjectURL(uploadedCvUrl);
+        uploadedCvUrl = "";
+      }
+
+      localStorage.removeItem(CV_STORAGE_KEY);
+      cvPreview.hidden = true;
+      cvDownload.hidden = true;
+      cvRemove.hidden = true;
+      cvStatus.textContent = "No CV uploaded yet.";
+    }
+
+    if (cvInput && cvPreview && cvDownload && cvRemove && cvStatus) {
+      try {
+        const storedCv = JSON.parse(localStorage.getItem(CV_STORAGE_KEY) || "null");
+        if (storedCv && storedCv.data) {
+          showUploadedCv(storedCv);
+        }
+      } catch {
+        cvStatus.textContent = "No CV uploaded yet.";
+      }
+
+      cvRemove.addEventListener("click", clearUploadedCv);
+
+      cvInput.addEventListener("change", () => {
+        const file = cvInput.files && cvInput.files[0];
+
+        if (!file) return;
+
+        if (file.type !== "application/pdf" && !file.name.toLowerCase().endsWith(".pdf")) {
+          cvStatus.textContent = "Please select a PDF file.";
+          cvInput.value = "";
+          return;
+        }
+
+        if (file.size > 4 * 1024 * 1024) {
+          cvStatus.textContent = "Please choose a PDF smaller than 4 MB.";
+          cvInput.value = "";
+          return;
+        }
+
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const dataUrl = String(reader.result);
+            const data = dataUrl.split(",")[1];
+            const cv = { name: file.name, data };
+
+            localStorage.setItem(CV_STORAGE_KEY, JSON.stringify(cv));
+            showUploadedCv(cv);
+          } catch {
+            cvStatus.textContent = "Browser storage is full. Try a smaller PDF.";
+          }
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+  </script>
+</body>
+</html>
